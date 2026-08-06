@@ -1,0 +1,4 @@
+project_id = "CHANGE_ME"
+region = "us-central1"
+state_bucket_name = "CHANGE_ME-globally-unique-tfstate"
+github_repository = "YOUR_GITHUB_ORG/food-delivery-platform"
