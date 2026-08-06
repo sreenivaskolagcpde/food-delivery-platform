@@ -109,7 +109,7 @@ git init
 git add .
 git commit -m "feat: bootstrap food delivery data platform"
 git branch -M main
-git remote add origin https://github.com/ORG/food-delivery-platform.git
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/food-delivery-platform.git
 git push -u origin main
 ```
 

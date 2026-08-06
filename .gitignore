@@ -1,7 +1,9 @@
 .terraform/
 *.tfstate
 *.tfstate.*
+*.tfplan
 *.tfvars
 crash.log
 .env
 __pycache__/
+.gcloud-config/
