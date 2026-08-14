@@ -132,6 +132,7 @@ resource "google_bigquery_dataset_iam_member" "composer_bq_data" {
   member     = "serviceAccount:${google_service_account.composer.email}"
 }
 
+/*
 resource "google_composer_environment" "main" {
   name   = "${var.name}-${var.environment}"
   region = var.region
@@ -148,3 +149,4 @@ resource "google_composer_environment" "main" {
 
   depends_on = [google_project_service.apis, google_project_iam_member.composer_worker]
 }
+*/
